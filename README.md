@@ -88,7 +88,7 @@ SkillForge aims to make personal skill development easier by providing a structu
 
 **Bhavani**
 
-GitHub: https://github.com/your-username
+GitHub: https://github.com/bhavaniboothapirla
 
 ---
 
