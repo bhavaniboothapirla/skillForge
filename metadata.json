@@ -1,0 +1,6 @@
+{
+  "name": "SkillForge",
+  "description": "A tactile, mobile-first personal skill growth tracker to forge mastery through deliberate practice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

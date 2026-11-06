@@ -1,0 +1,58 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html, body {
+    font-family: 'Archivo', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+}
+
+/* Custom subtle scrollbar for mobile overflow */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(140, 150, 165, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(140, 150, 165, 0.45);
+}
+
+@keyframes sparkBurst {
+  0% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--spark-dx), var(--spark-dy)) scale(0.2);
+    opacity: 0;
+  }
+}
+
+@keyframes sparkFloat {
+  0% {
+    transform: translate(-50%, 0) scale(0.9);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+    transform: translate(-50%, -10px) scale(1.05);
+  }
+  100% {
+    transform: translate(-50%, -35px) scale(1);
+    opacity: 0;
+  }
+}
+
+.animate-spark-burst {
+  animation: sparkBurst var(--spark-dur, 0.5s) cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-spark-float {
+  animation: sparkFloat 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
